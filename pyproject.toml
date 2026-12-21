@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "subdangler"
-version = "0.1.0"
+version = "0.1.1"
 description = "Dangling DNS / subdomain takeover risk checker (stdlib only)"
 readme = "README.md"
 license = { text = "MIT" }
